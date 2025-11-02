@@ -1,0 +1,15 @@
+Beijing,Tokyo,Seoul,Bangkok;Tokyo
+Hydrogen,Helium,Oxygen,Nitrogen;Hydrogen
+1912,1920,1931,1905;1912
+Paris,London,Berlin,Rome;Paris
+Jupiter,Saturn,Neptune,Uranus;Jupiter
+Japan,China,SouthKorea,Thailand;Japan
+1987,1989,1991,1985;1989
+Sydney,Canberra,Melbourne,Brisbane;Canberra
+Diamond,Ruby,Quartz,Sapphire;Diamond
+Mercury,Mars,Venus,Pluto;Mercury
+Nile,Amazon,Mississippi,Yangtze;Amazon
+1775,1781,1790,1765;1775
+Homer,Virgil,Ovid,Dante;Homer
+Rome,Milan,Naples,Turin;Rome
+1945,1950,1960,1941;1945
